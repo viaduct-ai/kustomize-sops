@@ -395,7 +395,7 @@ data:
   kustomize.buildOptions: "--enable-alpha-plugins --enable-exec"
 ```
 
-### KSOPS Repo Sever Patch
+### KSOPS Repo Server Patch
 
 The simplest way to integrate `KSOPS` with [Argo CD](https://github.com/argoproj/argo-cd/) is with a [strategic merge patch](https://github.com/kubernetes/community/blob/master/contributors/devel/sig-api-machinery/strategic-merge-patch.md) on the Argo CD repo server deployment. The patch below uses an init container to build `KSOPS` and volume mount to inject the `KSOPS` plugin and, optionally, override the [kustomize](https://github.com/kubernetes-sigs/kustomize/) executable.
 
